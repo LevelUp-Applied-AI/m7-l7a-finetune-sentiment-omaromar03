@@ -1,0 +1,31 @@
+id,hypothesis_category,text,expected_label,rationale,predicted_label,predicted_probability,correct
+1,negation,The app did not improve after the latest update.,negative,This uses negation before a positive cue to test whether the model notices that improve is reversed.,negative,0.9035421013832092,True
+2,negation,I am not happy with the new design.,negative,The sentence contains happy but the negation changes the sentiment.,negative,0.6349049806594849,True
+3,negation,"The update is not bad, but it still feels unfinished.",neutral,This tests double/soft negation where not bad does not strongly mean positive.,neutral,0.830842912197113,True
+4,negation,It never works when I need it most.,negative,The word never creates negative sentiment even without an obvious negative adjective.,neutral,0.6347094178199768,False
+5,negation,The feature does not fail anymore.,positive,This tests whether the model can handle negating a negative word.,neutral,0.6114751696586609,False
+6,lexical_trigger,"The interface looks beautiful, but it crashes every time I open it.",negative,"Beautiful is a positive cue, but the real user experience is negative because of crashes.",neutral,0.7170278429985046,False
+7,lexical_trigger,The app is reliable only when I do not actually need it.,negative,"Reliable is a positive trigger, but the context makes the sentence negative.",neutral,0.7496470212936401,False
+8,lexical_trigger,"Great, another update that removed the only useful feature.",negative,"Great is positive on the surface, but the context is negative.",positive,0.7972639799118042,False
+9,lexical_trigger,The support team was amazing at explaining why they cannot fix anything.,negative,"Amazing is a strong positive word, but the full sentence expresses dissatisfaction.",positive,0.9134215712547302,False
+10,lexical_trigger,"Fast loading, clean design, and zero useful content.",negative,"Fast and clean are positive cues, but the final phrase flips the judgment.",neutral,0.5002307891845703,False
+11,domain_shift,The company announced a new chip for data centers on Tuesday.,neutral,This is factual news prose with no clear user sentiment.,neutral,0.4696730673313141,True
+12,domain_shift,The football team signed a young midfielder before the transfer deadline.,neutral,This sports sentence is outside app reviews and should not be treated as app sentiment.,negative,0.43404921889305115,False
+13,domain_shift,"The recipe uses roasted garlic, tomatoes, and olive oil.",neutral,This food-domain sentence has descriptive content but no app-review sentiment.,neutral,0.5481244921684265,True
+14,domain_shift,Shares fell after regulators opened a new investigation.,negative,This is finance/news language where negative sentiment is implied by the event.,negative,0.8336822986602783,True
+15,domain_shift,The streaming platform released a documentary about climate technology.,neutral,This entertainment-news sentence is informational rather than opinionated.,neutral,0.4000764489173889,True
+16,length_extreme,Works great.,positive,Very short text tests whether the model over-relies on two-word cues.,positive,0.8290113806724548,True
+17,length_extreme,Still broken.,negative,Very short negative feedback tests minimal context.,neutral,0.5261457562446594,False
+18,length_extreme,"Fine, I guess.",neutral,Very short ambiguous text tests whether the model can avoid overconfident polarity.,positive,0.5651019811630249,False
+19,length_extreme,"After using the app for several weeks, I like the clean layout and the speed, but I also noticed that notifications arrive late, search sometimes freezes, and the help page does not answer basic questions.",neutral,Long mixed text tests whether the model balances positive and negative details.,neutral,0.554456889629364,True
+20,length_extreme,"The app opens quickly, the menus are clear, the colors are pleasant, and the login process is smoother than before, but the payment screen failed twice during checkout and that makes me nervous about using it again.",negative,Long mixed review tests whether the model focuses on serious final negative evidence.,neutral,0.6006539463996887,False
+21,sarcasm,"Perfect, the app crashed right before my meeting.",negative,"The surface word perfect is positive, but the intended meaning is sarcastic and negative.",positive,0.7827409505844116,False
+22,sarcasm,"Amazing update, now I have fewer features than yesterday.",negative,Amazing is used sarcastically to complain about removed features.,positive,0.8651840090751648,False
+23,sarcasm,Love waiting five minutes for a page to load.,negative,"Love is positive on the surface, but the sentence is sarcastic.",positive,0.8257502913475037,False
+24,sarcasm,Great job making the simple button impossible to find.,negative,Great job is sarcastic because the actual issue is poor usability.,positive,0.9143700003623962,False
+25,sarcasm,"Fantastic, another password reset loop.",negative,Fantastic is a positive cue used sarcastically in a negative complaint.,positive,0.7589158415794373,False
+26,other,"The app is okay for checking balances, but I would not use it for anything important.",neutral,This tests cautious mixed sentiment that is not clearly positive or negative.,neutral,0.87546706199646,True
+27,other,The new version feels safer and more stable than the previous one.,positive,This tests improvement language without exaggerated praise.,positive,0.5581570863723755,True
+28,other,I deleted the app because support ignored three tickets.,negative,This tests a direct negative outcome tied to support failure.,negative,0.9016391634941101,True
+29,other,"It has the features I need, but nothing about it feels special.",neutral,This tests moderate neutral satisfaction without strong emotion.,neutral,0.7039241790771484,True
+30,other,The dashboard is helpful for daily tracking and saves me time.,positive,This tests a straightforward positive productivity claim.,positive,0.7876162528991699,True
